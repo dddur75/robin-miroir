@@ -6,7 +6,7 @@
       "ok": true
     },
     {
-      "detail": "1427 enregistrements",
+      "detail": "1442 enregistrements",
       "nom": "Journal shadow lisible",
       "ok": true
     },
@@ -51,11 +51,11 @@
       "ok": true
     },
     {
-      "detail": "461",
+      "detail": "458",
       "nom": "Crédits API connus",
       "ok": true
     }
   ],
   "ok": true,
-  "ts": "2026-11-28T09:01:36Z"
+  "ts": "2026-11-29T08:57:20Z"
 }

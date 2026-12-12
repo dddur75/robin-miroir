@@ -1,8 +1,16 @@
 {
   "alertes_unsettled": [],
-  "credits_restants": 492,
+  "credits_restants": 488,
   "dernier_rapport": "2026-12-07T00:58:09Z",
   "dernier_reglement": "2026-12-12T15:44:59Z",
-  "derniere_capture": "2026-12-12T02:59:11Z",
-  "events_traites": {}
+  "derniere_capture": "2026-12-12T17:53:52Z",
+  "events_traites": {
+    "2b8890e5bd604e0c0a81a306d2e26db5": "2026-12-12T17:53:50Z",
+    "3a0779ac46ba3e73bb7dda80861e555d": "2026-12-12T17:53:50Z",
+    "52a005e23716872fc40b6471bdfcc80f": "2026-12-12T17:53:50Z",
+    "937d5d2a271843f9e36240ad5adde19d": "2026-12-12T17:53:50Z",
+    "95b2d56301ee4e365a9b5f96542a9c80": "2026-12-12T17:53:50Z",
+    "a8e014bd2e0d084e5f8aacd32f7e046f": "2026-12-12T17:53:50Z",
+    "bec1ad503aced23244a12656112a1292": "2026-12-12T17:53:50Z"
+  }
 }

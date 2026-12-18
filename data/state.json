@@ -1,8 +1,10 @@
 {
   "alertes_unsettled": [],
-  "credits_restants": 488,
+  "credits_restants": 487,
   "dernier_rapport": "2026-12-14T08:28:49Z",
   "dernier_reglement": "2026-12-18T06:52:30Z",
-  "derniere_capture": "2026-12-18T08:39:46Z",
-  "events_traites": {}
+  "derniere_capture": "2026-12-18T15:19:26Z",
+  "events_traites": {
+    "a59c135ff20f24b122d68dc19653f8b5": "2026-12-18T15:19:24Z"
+  }
 }
